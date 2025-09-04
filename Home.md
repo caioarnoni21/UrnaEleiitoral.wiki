@@ -16,6 +16,6 @@ Cada equipe é responsável por desenvolver um dos módulos, garantindo integra�
 
 # Diagrama de Classes 
 
-<img width="2000" height="1080" alt="image" src="https://github.com/user-attachments/assets/5599621b-f01d-49fa-a5e8-fb720826148c" />
+<img width="720" height="580" alt="image" src="https://github.com/user-attachments/assets/5599621b-f01d-49fa-a5e8-fb720826148c" />
 
 
