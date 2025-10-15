@@ -10,9 +10,8 @@ Cada equipe é responsável por desenvolver um dos módulos, garantindo integra�
 
 # Diagrama de Casos de Uso 
 
+<img width="1197" height="676" alt="image" src="https://github.com/user-attachments/assets/465e4877-65f8-4754-b2df-33b7376edaa6" />
  
-<img width="890" height="696" alt="image" src="https://github.com/user-attachments/assets/8797a03a-f102-4d2c-b5d0-19142b8887e6" />
-
 ## Especificação de Casos de Uso
 
 | **Identificação** | **UC01 – Votar** |
