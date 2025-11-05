@@ -1,4 +1,4 @@
-flowchart TD
+```mermaidflowchart TD
   %% Diagrama de Atividades: Gerenciar Eleição
 
   start([Início])
@@ -27,4 +27,4 @@ flowchart TD
   verificar -->|Documentos pendentes| corrigirDocs --> verificar
   verificar -->|Tudo certo| configurar --> publicar --> abrir
   abrir --> acompanhar --> encerrar --> apurar --> recursos
-  recursos --> homologar --> divulgar --> arquivar --> fim
+  recursos --> homologar --> divulgar --> arquivar --> fim```
