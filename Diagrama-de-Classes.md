@@ -1,0 +1,1 @@
+<img src="https://github.com/user-attachments/assets/5599621b-f01d-49fa-a5e8-fb720826148c" alt="Diagrama de Classes" style="max-width:100%; height:auto;">
